@@ -1,0 +1,62 @@
+@import url("./fonts.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  min-width: 270px;
+  font-family: "Montserrat", sans-serif;
+}
+
+p {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.row {
+  margin: 0;
+}
+
+.logo {
+  font-family: "Cookie", cursive;
+  font-weight: bold;
+  font-style: normal;
+}
+
+.about, .services, .differential {
+    padding: 2.5rem 0;
+}
+
+.tag {
+    margin: 0 auto;
+    display: inline-block;
+    padding: .5rem 2rem;
+    color: white;
+    clip-path: polygon(95% 0%, 100% 50%, 95% 100%, 0% 100%, 5% 50%, 0% 0%);
+}
+
+.card-icon i {
+    font-size: 7rem;
+}
+
+.differential .material-icon {
+    font-size: 1rem;
+}
+
+.differential li {
+    font-size: 1.2rem;
+}
+
+/*animation*/
+.hover-effect {
+  transition: transform 0.5s;
+}
+
+.hover-effect:hover {
+  transform: scale(1.6);
+}

@@ -1,0 +1,9 @@
+header: cabeçalho com as opções = logo || início - sobre - serviços - whatsapp
+
+início: uma breve introdução sobre a samira ou alguma imagem que remeta a educação com algum texto
+
+sobre: mais informações sobre as formações da samira e a experiência de atuação dela
+
+serviços: uma breve explicação sobre os serviços que ela oferta
+
+contatos: whatsapp, instagram, email profissional, linkedin (se tiver)
