@@ -1,4 +1,4 @@
-// SMOOTHSCROLL
+// scrool
 $(function () {
     $('.section-link').on('click', function (event) {
         let $anchor = $(this);
@@ -8,3 +8,31 @@ $(function () {
         event.preventDefault();
     });
 });
+
+//menu mobile
+function menuMobile() {
+    $('.menu-mobile, .menu-mobile-ul').toggleClass('active');
+    
+    $('html').css('overflow-y', 'auto');
+    $('.menu-mobile-ul').height(0);
+
+    if ($('.menu-mobile').hasClass('active')) {
+        $('html').css('overflow-y', 'hidden');
+        $('.menu-mobile-ul').css('height', 'auto');
+
+        const menuMobileUlHeight = $('.menu-mobile-ul').height();
+        $('.menu-mobile-ul').height(0);
+
+        setTimeout(function() {
+            $('.menu-mobile-ul').height(menuMobileUlHeight + 'px');
+        }, 0);
+
+        return;
+    }
+
+    $('html').css('overflow-y', 'auto');
+    $('.menu-mobile-ul').height(0);
+}
+
+$('#menuBtn').on('click', menuMobile);
+$('.menu-mobile-ul li').on('click', menuMobile);

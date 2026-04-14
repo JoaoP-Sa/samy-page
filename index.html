@@ -3,23 +3,86 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Aulas particulares de português online com a Prof. Samira Costa. Foco em redação para ENEM, preparação para Institutos Federais e gramática. Metodologia personalizada.">
+    <meta name="description" content="Aulas de português online com a Prof. Samira Costa. Foco em redação para ENEM, preparação para Institutos Federais e gramática. Metodologia personalizada.">
+    
+    <link rel="canonical" href="https://samiracosta.com.br" />
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://samiracosta.com.br">
+    <meta property="og:title" content="Aulas de Português Online | Samira Costa">
+    <meta property="og:description" content="Aulas personalizadas de português, redação para ENEM e preparação para Institutos Federais com a Prof. Samira Costa.">
+    <meta property="og:image" content="https://samiracosta.com.br/image/samy.png">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://samiracosta.com.br">
+    <meta property="twitter:title" content="Aulas de Português Online | Samira Costa">
+    <meta property="twitter:description" content="Aulas personalizadas de português, redação para ENEM e preparação para Institutos Federais com a Prof. Samira Costa.">
+    <meta property="twitter:image" content="https://samiracosta.com.br/image/samy.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Samira Costa - Aulas de Português",
+      "image": "https://samiracosta.com.br/image/samy.png",
+      "@id": "https://samiracosta.com.br",
+      "url": "https://samiracosta.com.br",
+      "telephone": "+5527992673337",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Online",
+        "addressRegion": "ES",
+        "addressCountry": "BR"
+      },
+      "description": "Aulas de português online com foco em redação para ENEM, preparação para Institutos Federais e gramática.",
+      "priceRange": "R$ 70,00",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de Educação",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Preparação para Institutos Federais"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Redação para prova do ENEM"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Gramática e Interpretação de Texto"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+
     <link rel="stylesheet" href="./css/bootstrap.min.css" />
     <link rel="stylesheet" href="./css/all.min.css" />
     <link rel="stylesheet" href="./css/style.css" />
-    <title>Aulas Particulares de Português Online | Samira Costa | ENEM e IFES</title>
+    <title>Aulas de Português Online | Samira Costa | ENEM e IFES</title>
   </head>
   <body>
-    <header class="bg-dark text-white">
+    <header class="bg-dark text-white" style="position: fixed; width: 100%; z-index: 100">
       <div class="container">
         <div class="row justify-content-between">
-          <div class="col-md-4">
+          <div class="col-md-4 d-flex justify-content-between align-items-center">
             <h2 class="logo mb-0" style="margin-top: 0.2rem">Samira Costa</h2>
+            <button id="menuBtn" class="mobile mobile-btn text-white btn btn-dark"><i class="fa-solid fa-bars"></i></button>
           </div>
           <div
-            class="col-md-4 d-flex align-items-center justify-content-center"
+            class="header-menu col-md-4 d-flex align-items-center"
           >
-            <ul class="d-flex list-unstyled justify-content-center gap-4 mb-0">
+            <ul class="d-flex list-unstyled justify-content-center gap-4 mb-0 desktop">
               <li><a class="text-white text-decoration-none" href="/#inicio">Início</a></li>
               <li><a class="text-white text-decoration-none" href="/#sobre">Sobre</a></li>
               <li><a class="text-white text-decoration-none" href="/#servicos">Serviços</a></li>
@@ -27,6 +90,21 @@
             </ul>
           </div>
         </div>
+      </div>
+      <div class="menu-mobile mobile" style="position: relative;">
+        <ul class="menu-mobile-ul list-unstyled text-center mb-0">
+            <li class="py-3"><a class="text-white text-decoration-none" href="/#inicio">Início</a></li>
+            <li class="py-3"><a class="text-white text-decoration-none" href="/#sobre">Sobre</a></li>
+            <li class="py-3"><a class="text-white text-decoration-none" href="/#servicos">Serviços</a></li>
+            <li class="py-3"><a class="text-white text-decoration-none" href="/#contatos">Contatos</a></li>
+        </ul>
+
+        <div class="menu-background" 
+             style="position: fixed; 
+                    background-color: rgba(0, 0, 0, 0.5); 
+                    width: 100%; 
+                    height: 100%;
+                    z-index: 99;"></div>
       </div>
     </header>
     <main>
@@ -36,17 +114,17 @@
              class="d-flex justify-content-center">
           <img
             src="./image/book-library-with-open-textbook.jpg"
-            alt="Livros e material de estudo para aulas de português"
+            alt="Aulas de português online com foco em redação ENEM"
           />
         </div>
-        <div class="w-100" style="position: absolute; bottom: 10rem;">
+        <div class="w-100 start-text" style="position: absolute;">
           <div class="container" >
             <div class="row">
-              <div class="col-md-6 text-white">
-                <h2>
+              <div class="col-lg-6 text-white">
+                <h1>
                   <b>Aprenda Português com foco, estratégia e acompanhamento
                   individual</b>
-                </h2>
+                </h1>
                 <p class="pt-3">
                   Professora licenciada em Letras – Língua Portuguesa, com
                   experiência desde 2021, oferecendo aulas personalizadas para
@@ -64,10 +142,10 @@
       <section style="background-color: #1f8e42;" class="about text-white" id="sobre">
         <div class="container">
           <div class="row">
-            <div class="col-md-6">
-              <img src="./image/samy.png" class="rounded" alt="Professora Samira Costa - Aulas Particulares de Português" />
+            <div class="col-lg-6 sammy-img">
+              <img src="./image/samy.png" class="rounded" alt="Professora Samira Costa - Aulas de Português" />
             </div>
-            <div class="col-md-6 pt-4">
+            <div class="col-lg-6 pt-4">
               <h2><b>Sobre a Professora</b></h2>
               <p class="pt-3" style="text-align: justify">
                 Sou licenciada em Letras – Língua Portuguesa pelo <b>IFES</b> e
@@ -105,8 +183,8 @@
               </div>
             </div>
           </div>
-          <div class="row" style="margin-top: 3rem;">
-            <div class="col-md-4">
+          <div class="row services-cards" style="margin-top: 3rem;">
+            <div class="col-lg-4">
               <div class="card h-100 pt-2">
                 <div class="card-body">
                   <div class="card-icon text-center">
@@ -124,7 +202,7 @@
                 </div>
               </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-lg-4">
               <div class="card h-100 pt-2">
                 <div class="card-body">
                   <div class="card-icon text-center">
@@ -142,7 +220,7 @@
                 </div>
               </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-lg-4">
               <div class="card h-100 pt-2">
                 <div class="card-body">
                   <div class="card-icon text-center">
@@ -194,9 +272,9 @@
             <div class="col-md-12 text-center">
               <div class="d-inline-block">
                 <h3><b>Contatos</b></h3>
-                <ul class="list-unstyled d-flex justify-content-between gap-4 mb-0">
+                <ul class="list-unstyled contacts-list mb-0">
                   <li>
-                    <a href="https://api.whatsapp.com/send?phone=5527992673337&text=Olá Samira, gostaria de saber mais sobre as aulas particulares de português."
+                    <a href="https://api.whatsapp.com/send?phone=5527992673337&text=Olá Samira, gostaria de saber mais sobre as aulas de português."
                        target="_blank"
                        class="text-white text-decoration-none"><i class="fa-brands fa-whatsapp"></i> +55 (27) 99267-3337</a>
                   </li>
@@ -213,14 +291,15 @@
             </div>
           </div>
         </div>
-        <p class="text-center bg-dark pt-1 mb-0">
+        <footer>
+          <p class="text-center bg-dark pt-1 mb-0">
           Samira Costa da Rocha &copy; 2026 - Todos os Direitos Reservados.
         </p>
         <p class="text-center bg-dark py-0 mb-1">
           <small style="font-size: .8rem;">Desenvolvido por <a class="text-decoration-none" href="https://api.whatsapp.com/send?phone=5527996874483&text=">João Pedro de Sá.</a></small>
         </p>
         <a
-          href="https://api.whatsapp.com/send?phone=5527992673337&text=Olá Samira, gostaria de saber mais sobre as aulas particulares de português."
+          href="https://api.whatsapp.com/send?phone=5527992673337&text=Olá Samira, gostaria de saber mais sobre as aulas de português."
           target="_blank"
           style="
             position: fixed;
@@ -237,9 +316,10 @@
           class="btn-success text-white text-center hover-effect"
           ><i
             class="fa-brands fa-whatsapp"
-            style="position: relative; bottom: 0.27rem"
+            style="position: relative; bottom: 0.1rem"
           ></i
         ></a>
+        </footer>
       </section>
     </main>
   </body>

@@ -18,6 +18,26 @@ p {
     font-weight: 500;
 }
 
+.desktop {
+    display: initial;
+}
+
+.mobile {
+    display: none !important;
+}
+
+header {
+    top: 0;
+}
+
+.header-menu {
+    justify-content: center;
+}
+
+.start {
+    margin-top: 37px;
+}
+
 .row {
   margin: 0;
 }
@@ -28,8 +48,26 @@ p {
   font-style: normal;
 }
 
+.mobile-btn {
+    outline: none;
+    font-size: 1.5rem;
+}
+
+.menu-mobile-ul {
+    transition: height .5s ease;
+    overflow: hidden;
+}
+
+.menu-mobile-ul:not(.active) {
+    height: 0;
+}
+
 .about, .services, .differential {
     padding: 2.5rem 0;
+}
+
+.start-text {
+    bottom: 10rem;
 }
 
 .tag {
@@ -52,6 +90,12 @@ p {
     font-size: 1.2rem;
 }
 
+.contacts-list {
+    display: flex;
+    justify-content: between;
+    gap: 1.5rem;
+}
+
 /*animation*/
 .hover-effect {
   transition: transform 0.5s;
@@ -59,4 +103,66 @@ p {
 
 .hover-effect:hover {
   transform: scale(1.6);
+}
+
+@media screen and (max-width: 992px) {
+    .sammy-img {
+        text-align: center;
+    }
+
+    .sammy-img img {
+        width: 100%;
+        max-width: 425px;
+    }
+
+    .services-cards {
+        gap: 3rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .desktop {
+        display: none !important;
+    }
+
+    .mobile {
+        display: initial !important;
+    }
+
+    .header-menu {
+        justify-content: end;
+    }
+
+    .menu-mobile:not(.active) {
+        display: none !important;
+    }
+
+    .start {
+        margin-top: 50px;
+    }
+
+    .contacts-list {
+        flex-direction: column;
+        gap: .4rem;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .start-text {
+        bottom: 6rem;
+    }
+
+    .tag p {
+        font-size: 25px !important;
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .start-text {
+        bottom: 5rem;
+    }
+
+    .start-text p, .contact, footer p {
+        font-size: 15px;
+    }
 }
