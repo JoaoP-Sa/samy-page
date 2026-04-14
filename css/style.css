@@ -66,6 +66,17 @@ header {
     padding: 2.5rem 0;
 }
 
+.left-to-right .container {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all .5s ease
+}
+
+.left-to-right:not(.active) .container {
+  opacity: 0;
+  transform: translateX(-10rem);
+}
+
 .start-text {
     bottom: 10rem;
 }
@@ -80,6 +91,17 @@ header {
 
 .card-icon i {
     font-size: 7rem;
+}
+
+.right-to-left .container {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all .5s ease
+}
+
+.right-to-left:not(.active) .container {
+  opacity: 0;
+  transform: translateX(10rem);
 }
 
 .differential .material-icon {
